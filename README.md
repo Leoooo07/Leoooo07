@@ -1,6 +1,8 @@
 ![Offline tools for cash flow, refunds and reconciliation](./finance-tools.svg)
 
-I work in finance and accounting. I build open-source tools for people who need to check where their money went and when it should arrive.
+I'm Hemant. I work in finance and accounting and build open-source tools for cash flow planning, refund tracking and bank reconciliation.
+
+**Start here** · [Plan around a late payment](https://github.com/Leoooo07/BufferDays) · [Check a missing refund](https://github.com/Leoooo07/RefundTally) · [Match invoices to payments](https://github.com/Leoooo07/PaisePair)
 
 ## Try a sample
 
@@ -35,4 +37,4 @@ Choose **Source ZIP** in a project’s README, extract it and run `node --test t
 
 **Trying a tool?** Use **Give feedback** in its README to describe a confusing step or an unexpected result. Use fictional records only.
 
-All three projects use the MIT license. Development and maintenance include AI assistance.
+All five tools use the MIT license. Development and maintenance include AI assistance.
