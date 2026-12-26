@@ -1,25 +1,27 @@
 ![Offline finance tools for invoice matching, ageing and bank reconciliation](./finance-tools.svg)
 
-## Pick a task
+I work in finance and accounting. I build open-source tools that help teams match payments, prioritise collections and spot gaps in bank statements.
 
-Each project works in a browser from a single HTML file. Try the fictional example first. Your CSV data stays on your device.
+Each tool runs offline in your browser and calculates INR amounts in paise. Your files stay on your device.
 
-| Project | What it helps you do | Try it | Changes |
-| --- | --- | --- | --- |
-| [PaisePair](https://github.com/Leoooo07/PaisePair) | Match invoices to payments and export ambiguous entries for review. | [ZIP](https://github.com/Leoooo07/PaisePair/archive/refs/heads/main.zip) | [Commits](https://github.com/Leoooo07/PaisePair/commits/main/) |
-| [DueLens](https://github.com/Leoooo07/DueLens) | Group open balances by customer and days overdue to plan follow-ups. | [ZIP](https://github.com/Leoooo07/DueLens/archive/refs/heads/main.zip) | [Commits](https://github.com/Leoooo07/DueLens/commits/main/) |
-| [StatementCheck](https://github.com/Leoooo07/StatementCheck) | Trace a balance gap to a bank entry and review repeated references. | [ZIP](https://github.com/Leoooo07/StatementCheck/archive/refs/heads/main.zip) | [Commits](https://github.com/Leoooo07/StatementCheck/commits/main/) |
+## Try a sample
 
-**To get started**, extract a ZIP and open the HTML file named after the project. Use the example CSV as a template for your own data.
+Choose a ZIP, extract it and open the HTML file named after the project. Each one starts with fictional records. No account or installation is required.
 
-## Three checks you can reproduce
+| Project | What to check in the sample | Download |
+| --- | --- | --- |
+| [**PaisePair**](https://github.com/Leoooo07/PaisePair) | **Invoice matching** · Select **Review** and search for `Banyan`. Two payments compete for one ₹5,800 invoice. | [ZIP](https://github.com/Leoooo07/PaisePair/archive/refs/heads/main.zip) |
+| [**DueLens**](https://github.com/Leoooo07/DueLens) | **Receivables ageing** · Choose **All overdue** and **Customers**. North Kite owes ₹48,100 across three overdue invoices. | [ZIP](https://github.com/Leoooo07/DueLens/archive/refs/heads/main.zip) |
+| [**StatementCheck**](https://github.com/Leoooo07/StatementCheck) | **Bank reconciliation** · Enter `12256` in **Closing INR** and click **Update current report**. The closing balance matches, yet record 4 is ₹25 short. | [ZIP](https://github.com/Leoooo07/StatementCheck/archive/refs/heads/main.zip) |
 
-- **PaisePair** — Search for `Banyan` under **Review**. Two payments compete for one invoice. Export the three rows to see why they need a decision.
-- **DueLens** — Select **All overdue** and **Customers**. North Kite has three overdue invoices totalling ₹48,100.
-- **StatementCheck** — Choose **Balance gap**. The recorded balance on record 4 is ₹25 below the expected amount. The next row reconciles.
+## Verify a result
+
+Run `node --test test.cjs` in the extracted project folder with Node.js 24 or newer. The tests cover calculations, filters and CSV exports. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
+
+**Recent changes** · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
 
 ## Contribute
 
-Report problems in the relevant repository using fictional data. Include the expected result, actual result and settings so someone else can reproduce the issue. Please keep real statements, invoices and customer information private.
+If a result looks wrong, open an issue in the relevant project. Include the smallest fictional example that reproduces it, the settings you used and the expected and actual results. Keep real invoices, statements and customer details private.
 
-All three tools use the MIT license. Development and maintenance include AI assistance. Run `node --test test.cjs` in each project with Node.js 24 or newer to check the logic and interface controls.
+All three projects use the MIT license. Development and maintenance include AI assistance.
