@@ -1,24 +1,29 @@
-![Offline finance tools for invoice matching, ageing and bank reconciliation](./finance-tools.svg)
+![Offline tools for cash flow, refunds and reconciliation](./finance-tools.svg)
 
-I work in finance and accounting. I build open-source tools that help teams match payments, prioritise collections and spot gaps in bank statements.
-
-Each tool runs offline in your browser and calculates INR amounts in paise. Your files stay on your device.
+I work in finance and accounting. I build open-source tools for people who need to check where their money went and when it should arrive.
 
 ## Try a sample
 
-Download one HTML file and open it in a desktop browser. Each tool starts with fictional records. No account or installation is required.
+Download one HTML file and open it in a desktop browser. Each app starts with fictional records, calculates INR in paise and runs offline. No account or bank connection is required.
 
-| Project | What to check in the sample | Download |
+| Project | What to try | Download |
 | --- | --- | --- |
-| [**PaisePair**](https://github.com/Leoooo07/PaisePair) | **Invoice matching** · Select **Review** and search for `Banyan`. Two payments compete for one ₹5,800 invoice. | [HTML](https://github.com/Leoooo07/PaisePair/releases/download/v0.1.0/PaisePair.html) |
-| [**DueLens**](https://github.com/Leoooo07/DueLens) | **Receivables ageing** · Choose **All overdue** and **Customers**. North Kite owes ₹48,100 across three overdue invoices. | [HTML](https://github.com/Leoooo07/DueLens/releases/download/v0.1.0/DueLens.html) |
-| [**StatementCheck**](https://github.com/Leoooo07/StatementCheck) | **Bank reconciliation** · Enter `12256` in **Closing INR** and click **Update current report**. The closing balance matches, yet record 4 is ₹25 short. | [HTML](https://github.com/Leoooo07/StatementCheck/releases/download/v0.1.0/StatementCheck.html) |
+| [**BufferDays**](https://github.com/Leoooo07/BufferDays) | Test a late salary or client payment. Try two days of delay and then three to see when the ₹4,000 reserve breaks. | [HTML](https://github.com/Leoooo07/BufferDays/releases/download/v0.1.0/BufferDays.html) |
+| [**RefundTally**](https://github.com/Leoooo07/RefundTally) | Check a partial refund. Two ₹640 credits compete for one claim and stay unlinked until reviewed. | [HTML](https://github.com/Leoooo07/RefundTally/releases/download/v0.1.0/RefundTally.html) |
+| [**PaisePair**](https://github.com/Leoooo07/PaisePair) | Choose **Review** and search for `Banyan`. Two payments compete for one ₹5,800 invoice. | [HTML](https://github.com/Leoooo07/PaisePair/releases/download/v0.1.0/PaisePair.html) |
+| [**DueLens**](https://github.com/Leoooo07/DueLens) | Select **All overdue** and **Customers**. North Kite owes ₹48,100 across three invoices. | [HTML](https://github.com/Leoooo07/DueLens/releases/download/v0.1.0/DueLens.html) |
+| [**StatementCheck**](https://github.com/Leoooo07/StatementCheck) | Enter `12256` under **Closing INR** and update the report. The close matches while record 4 is ₹25 short. | [HTML](https://github.com/Leoooo07/StatementCheck/releases/download/v0.1.0/StatementCheck.html) |
+
+## Connect two tools
+
+- **DueLens → BufferDays** · Export individual invoices and append them to a cash plan. Try a later collection date to see when the balance falls below your reserve.
+- **StatementCheck → RefundTally** · Export relevant bank rows and append the credits for review. Verify the references before linking any refund.
 
 ## Verify a result
 
-For the full source, choose **Source ZIP** in a project’s README. Extract the folder and run `node --test test.cjs` with Node.js 24 or newer. The tests cover calculations, filters and CSV exports. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
+Choose **Source ZIP** in a project’s README, extract it and run `node --test test.cjs` with Node.js 24 or newer. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
 
-**Recent changes** · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
+**Recent changes** · [BufferDays](https://github.com/Leoooo07/BufferDays/commits/main/) · [RefundTally](https://github.com/Leoooo07/RefundTally/commits/main/) · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
 
 ## Contribute
 

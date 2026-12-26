@@ -1,6 +1,6 @@
 <svg width="1000" height="220" viewBox="0 0 1000 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title description">
   <title id="title">Offline finance tools</title>
-  <desc id="description">Three open source INR tools for matching invoices, grouping overdue balances and checking bank statements.</desc>
+  <desc id="description">Five open-source tools for cash flow, refunds, invoices, receivables and bank statements.</desc>
   <defs>
     <linearGradient id="paper" x1="0" y1="0" x2="1" y2=".5">
       <stop stop-color="#0a2634"/><stop offset="1" stop-color="#10463f"/>
@@ -15,7 +15,7 @@
     <path d="M44 48h34" stroke="#91e6c5" stroke-width="4" stroke-linecap="round"/>
     <text x="94" y="53" fill="#91e6c5" font-size="15" font-weight="600" letter-spacing="2.7">OPEN SOURCE  /  INR</text>
     <text x="40" y="118" fill="#fff" font-size="48" font-weight="700" letter-spacing="-1.8">Offline finance tools</text>
-    <text x="43" y="163" fill="#c6e4e0" font-size="21">Reconcile invoices, receivables and bank records.</text>
+    <text x="43" y="163" fill="#c6e4e0" font-size="21">Plan cash flow and reconcile INR transactions.</text>
   </g>
   <g transform="translate(643 38)">
     <rect x="4" y="7" width="164" height="124" rx="12" fill="#94d2bb" transform="rotate(-7 86 69)"/>
