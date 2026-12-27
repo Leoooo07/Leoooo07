@@ -12,8 +12,8 @@ Download one HTML file and open it in a desktop browser. Each app starts with fi
 | --- | --- | --- |
 | [**BufferDays**](https://github.com/Leoooo07/BufferDays) | Test a late salary or client payment. Try two days of delay and then three to see when the ₹4,000 reserve breaks. | [HTML](https://github.com/Leoooo07/BufferDays/releases/download/v0.1.0/BufferDays.html) |
 | [**RefundTally**](https://github.com/Leoooo07/RefundTally) | Check a partial refund. Two ₹640 credits compete for one claim and stay unlinked until reviewed. | [HTML](https://github.com/Leoooo07/RefundTally/releases/download/v0.1.0/RefundTally.html) |
-| [**PaisePair**](https://github.com/Leoooo07/PaisePair) | Choose **Review** and search for `Banyan`. Two payments compete for one ₹5,800 invoice. | [HTML](https://github.com/Leoooo07/PaisePair/releases/download/v0.1.0/PaisePair.html) |
-| [**DueLens**](https://github.com/Leoooo07/DueLens) | Select **All overdue** and **Customers**. North Kite owes ₹48,100 across three invoices. | [HTML](https://github.com/Leoooo07/DueLens/releases/download/v0.1.0/DueLens.html) |
+| [**PaisePair**](https://github.com/Leoooo07/PaisePair) | Under **Review**, choose **View candidates** on `INV-103` to compare two ₹5,800 payments. | [HTML](https://github.com/Leoooo07/PaisePair/releases/download/v0.2.0/PaisePair.html) |
+| [**DueLens**](https://github.com/Leoooo07/DueLens) | Export **Customers** by age. Of North Kite’s ₹48,100 overdue, ₹18,300 is 61–90 days late. | [HTML](https://github.com/Leoooo07/DueLens/releases/download/v0.2.0/DueLens.html) |
 | [**StatementCheck**](https://github.com/Leoooo07/StatementCheck) | Enter `12256` under **Closing INR** and update the report. The close matches while record 4 is ₹25 short. | [HTML](https://github.com/Leoooo07/StatementCheck/releases/download/v0.1.0/StatementCheck.html) |
 
 ## Connect two tools
