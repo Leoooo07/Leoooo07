@@ -29,11 +29,9 @@ Choose **Source ZIP** in a project’s README, extract it and run `node --test t
 
 ## Contribute
 
-**First pull request?** Each example below includes a way to reproduce the problem and test a change. Check the issue status before starting.
+**First pull request?** [DueLens issue #1](https://github.com/Leoooo07/DueLens/issues/1) asks for a clearer result count for screen reader users. In the sample, choose **All overdue** and **Customers**, then search for `North Kite`. One row represents three invoices totalling ₹48,100. Can you make the count announce both numbers?
 
-- [PaisePair · Keep search results when a name has extra spaces](https://github.com/Leoooo07/PaisePair/issues/1)
-- [DueLens · Distinguish customer and invoice counts](https://github.com/Leoooo07/DueLens/issues/1)
-- [StatementCheck · Search in either supported date format](https://github.com/Leoooo07/StatementCheck/issues/1)
+Check the issue and [open pull requests](https://github.com/Leoooo07/DueLens/pulls) before starting. The [contribution guide](https://github.com/Leoooo07/DueLens/blob/main/CONTRIBUTING.md) explains how to test your change.
 
 **Trying a tool?** Use **Give feedback** in its README to describe a confusing step or an unexpected result. Use fictional records only.
 
