@@ -14,7 +14,7 @@ Download one HTML file and open it in a desktop browser. Each app starts with fi
 
 | Project | What to try | Latest download |
 | --- | --- | --- |
-| [**Leo Finance OS**](https://github.com/Leoooo07/LeoFinanceOS) | Review the two Blue Ink entries and compare GST amounts before closing the ledger. | [HTML](https://github.com/Leoooo07/LeoFinanceOS/releases/latest/download/LeoFinanceOS.html) |
+| [**Leo Finance OS**](https://github.com/Leoooo07/LeoFinanceOS) · [Demo](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) | Review the two Blue Ink entries and compare GST amounts before closing the ledger. | [HTML](https://github.com/Leoooo07/LeoFinanceOS/releases/latest/download/LeoFinanceOS.html) |
 | [**BufferDays**](https://github.com/Leoooo07/BufferDays) · [Demo](https://leoooo07.github.io/BufferDays/BufferDays.html) | Test a late salary or client payment. Try two days of delay and then three to see when the ₹4,000 reserve breaks. | [HTML](https://github.com/Leoooo07/BufferDays/releases/latest/download/BufferDays.html) |
 | [**RefundTally**](https://github.com/Leoooo07/RefundTally) · [Demo](https://leoooo07.github.io/RefundTally/RefundTally.html) | Check a partial refund. Two ₹640 credits compete for one claim and stay unlinked until reviewed. | [HTML](https://github.com/Leoooo07/RefundTally/releases/latest/download/RefundTally.html) |
 | [**PaisePair**](https://github.com/Leoooo07/PaisePair) · [Demo](https://leoooo07.github.io/PaisePair/PaisePair.html) | Under **Review**, choose **View candidates** on `INV-103` to compare two ₹5,800 payments. | [HTML](https://github.com/Leoooo07/PaisePair/releases/latest/download/PaisePair.html) |
@@ -30,7 +30,7 @@ Download one HTML file and open it in a desktop browser. Each app starts with fi
 
 Choose **Code → Download ZIP** in a repository, extract it and run `node --test test.cjs` with Node.js 24 or newer. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
 
-**Recent changes** · [BufferDays](https://github.com/Leoooo07/BufferDays/commits/main/) · [RefundTally](https://github.com/Leoooo07/RefundTally/commits/main/) · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
+**Recent changes** · [Leo Finance OS](https://github.com/Leoooo07/LeoFinanceOS/commits/main/) · [BufferDays](https://github.com/Leoooo07/BufferDays/commits/main/) · [RefundTally](https://github.com/Leoooo07/RefundTally/commits/main/) · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
 
 ## One customer, three invoices
 
