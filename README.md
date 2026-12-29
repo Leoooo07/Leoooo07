@@ -6,6 +6,12 @@ I turn recurring finance tasks into small, offline tools. I focus on matching pa
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
 
+## The CFO Challenge · Payroll Friday
+
+**[Play the 5-minute case](https://leoooo07.github.io/The-CFO-Challenge/)** · [Source and scoring](https://github.com/Leoooo07/The-CFO-Challenge)
+
+You have ₹14 lakh, six vendor payments and payroll due today. Investigate the evidence, decide what to release and choose a funding plan. Take your score and a printable decision report to the board.
+
 ## A 30-second cash flow case
 
 **[Will a late receipt put payroll at risk?](https://leoooo07.github.io/Leoooo07/#case)** Compare a one-day delay with a two-day delay. Payroll clears in both cases. Can you spot when cash dips ₹10,000 below the reserve?
