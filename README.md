@@ -6,9 +6,9 @@ I build finance tools and data pipelines for recurring accounting tasks. I focus
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
 
-## LedgerWarehouse · PostgreSQL and Python
+## LedgerWarehouse · PostgreSQL, Python and Power BI
 
-**[Explore the warehouse](https://github.com/Leoooo07/LedgerWarehouse)** · [SQL models](https://github.com/Leoooo07/LedgerWarehouse/blob/main/sql/marts.sql) · [June reconciliation](https://github.com/Leoooo07/LedgerWarehouse/blob/main/example/reconciliation.csv)
+**[Power BI project and preview](https://github.com/Leoooo07/LedgerWarehouse/blob/main/powerbi/README.md)** · **[Explore the warehouse](https://github.com/Leoooo07/LedgerWarehouse)** · [SQL models](https://github.com/Leoooo07/LedgerWarehouse/blob/main/sql/marts.sql) · [June reconciliation](https://github.com/Leoooo07/LedgerWarehouse/blob/main/example/reconciliation.csv)
 
 A ₹2,500 bank shortfall hides four exceptions in this fictional close. Trace the split credit, check which receipt cleared in July and see how the collection queue prioritises ₹1.5 lakh overdue.
 
