@@ -1,18 +1,32 @@
-![Offline tools for cash flow, refunds and reconciliation](./finance-tools.svg)
+# Hi, I'm Hemant Raut
 
-I'm Hemant Raut. I work in finance and accounting and build open-source tools for cash flow planning, refund tracking and bank reconciliation.
+**Finance & accounting · Audit · Open-source finance automation**
 
-[**Explore the portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Try Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html)
+I turn recurring finance tasks into small, offline tools. I focus on matching payments to invoices, finding errors in bank statements and planning cash around late collections.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-143f3c) ![Node 24](https://img.shields.io/badge/Node.js-24-177258) ![Offline HTML](https://img.shields.io/badge/HTML-offline-336078) ![MIT](https://img.shields.io/badge/License-MIT-406476)
+[**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
+
+## A 30-second cash flow case
+
+**[Will a late receipt put payroll at risk?](https://leoooo07.github.io/Leoooo07/#case)** Compare a one-day delay with a two-day delay. Payroll clears in both cases. Can you spot when cash dips ₹10,000 below the reserve?
+
+## Selected projects
+
+All six tools run offline as single HTML files. The demos use fictional records and calculate INR amounts in paise. You can try them without signing in or connecting a bank account.
+
+| Project | What you can try | Live demo |
+| --- | --- | --- |
+| [**Leo Finance OS**](https://github.com/Leoooo07/LeoFinanceOS) | Review two ledger entries and compare GST amounts. | [Demo](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) |
+| [**PaisePair**](https://github.com/Leoooo07/PaisePair) | Compare two ₹5,800 payments against one invoice. | [Demo](https://leoooo07.github.io/PaisePair/PaisePair.html) |
+| [**StatementCheck**](https://github.com/Leoooo07/StatementCheck) | Trace a ₹25 discrepancy even when the closing balance agrees. | [Demo](https://leoooo07.github.io/StatementCheck/StatementCheck.html) |
+| [**DueLens**](https://github.com/Leoooo07/DueLens) | See how much of a customer’s balance is 61–90 days late. | [Demo](https://leoooo07.github.io/DueLens/DueLens.html) |
+| [**BufferDays**](https://github.com/Leoooo07/BufferDays) | Find the day a delayed payment breaks a ₹4,000 reserve. | [Demo](https://leoooo07.github.io/BufferDays/BufferDays.html) |
+| [**RefundTally**](https://github.com/Leoooo07/RefundTally) | Decide which of two ₹640 credits belongs to a refund. | [Demo](https://leoooo07.github.io/RefundTally/RefundTally.html) |
 
 **Leo Finance OS**  [![Latest release](https://img.shields.io/github/v/release/Leoooo07/LeoFinanceOS?color=177258)](https://github.com/Leoooo07/LeoFinanceOS/releases/latest) [![Checks](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/check.yml) [![Security](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/security.yml)
 
-**Try a 30-second case** · [Will a late receipt put payroll at risk?](https://leoooo07.github.io/Leoooo07/#case) Move the collection date by two days and inspect the cash shortfall.
-
-**Start here** · [Plan around a late payment](https://github.com/Leoooo07/BufferDays) · [Check a missing refund](https://github.com/Leoooo07/RefundTally) · [Match invoices to payments](https://github.com/Leoooo07/PaisePair)
-
-## Try a sample
+<details>
+<summary>Download the tools and follow the sample cases</summary>
 
 Download one HTML file and open it in a desktop browser. Each app starts with fictional records, calculates INR in paise and runs offline. No account or bank connection is required.
 
@@ -25,27 +39,58 @@ Download one HTML file and open it in a desktop browser. Each app starts with fi
 | [**DueLens**](https://github.com/Leoooo07/DueLens) · [Demo](https://leoooo07.github.io/DueLens/DueLens.html) | Export **Customers** by age. Of North Kite’s ₹48,100 overdue, ₹18,300 is 61–90 days late. | [HTML](https://github.com/Leoooo07/DueLens/releases/latest/download/DueLens.html) |
 | [**StatementCheck**](https://github.com/Leoooo07/StatementCheck) · [Demo](https://leoooo07.github.io/StatementCheck/StatementCheck.html) | Enter `12256` under **Closing INR** and update the report. The close matches while record 4 is ₹25 short. | [HTML](https://github.com/Leoooo07/StatementCheck/releases/latest/download/StatementCheck.html) |
 
-## Connect two tools
+</details>
 
-- **DueLens → BufferDays** · Export individual invoices and append them to a cash plan. Try a later collection date to see when the balance falls below your reserve.
-- **StatementCheck → RefundTally** · Export relevant bank rows and append the credits for review. Verify the references before linking any refund.
-
-## Verify a result
-
-Choose **Code → Download ZIP** in a repository, extract it and run `node --test test.cjs` with Node.js 24 or newer. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
-
-**Recent changes** · [Leo Finance OS](https://github.com/Leoooo07/LeoFinanceOS/commits/main/) · [BufferDays](https://github.com/Leoooo07/BufferDays/commits/main/) · [RefundTally](https://github.com/Leoooo07/RefundTally/commits/main/) · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
-
-## One customer, three invoices
+<details>
+<summary>See DueLens group three invoices under one customer</summary>
 
 ![DueLens filtering the example ledger for North Kite](demo.gif)
 
 North Kite owes ₹48,100 across three overdue invoices. Switching to Customers shows one row while retaining all three invoices in the accessible count.
 
+</details>
+
+## Finance and technical toolkit
+
+| Area | Tools and practices |
+| --- | --- |
+| Accounting | Zoho Books · Tally · SAP · Oracle · Excel |
+| Audit and controls | Ledger review · Bank reconciliation · GST checks · Control testing |
+| Planning | Receivables ageing · Cash flow forecasting · Payment scenarios |
+| Development | JavaScript · HTML · Node.js · GitHub Actions · Regression tests |
+
+![JavaScript](https://img.shields.io/badge/JavaScript-143f3c) ![Node 24](https://img.shields.io/badge/Node.js-24-177258) ![Offline HTML](https://img.shields.io/badge/HTML-offline-336078) ![MIT](https://img.shields.io/badge/License-MIT-406476)
+
+## Currently exploring
+
+I'm building a CFO command center around daily finance decisions. Two workflows I'm working on are tracing a cash shortfall back to an overdue invoice and checking refund claims against bank credits.
+
+<details>
+<summary>Try these workflows across two tools</summary>
+
+- **DueLens → BufferDays** · Export individual invoices and append them to a cash plan. Try a later collection date to see when the balance falls below your reserve.
+- **StatementCheck → RefundTally** · Export relevant bank rows and append the credits for review. Verify the references before linking any refund.
+
+</details>
+
 ## Contributors
 
-Thanks to [Devesh-Yadav10](https://github.com/Devesh-Yadav10) for fixing [party search](https://github.com/Leoooo07/PaisePair/pull/2) and [date search](https://github.com/Leoooo07/StatementCheck/pull/2).
+Thanks to [Devesh-Yadav10](https://github.com/Devesh-Yadav10) for two merged fixes.
+
+| Merged pull request | What changed |
+| --- | --- |
+| [PaisePair #2](https://github.com/Leoooo07/PaisePair/pull/2) | Party searches find names even when the spacing varies. |
+| [StatementCheck #2](https://github.com/Leoooo07/StatementCheck/pull/2) | Transactions can be found using either supported date format. |
+
+<details>
+<summary>Contribute a test or verify a result</summary>
 
 **First contribution?** Try adding a regression test for an all-income ledger in [SpendScope](https://github.com/Leoooo07/LeoFinanceOS/blob/main/CONTRIBUTING.md). Check that the category list stays empty, with no division by zero. Check [open work](https://github.com/Leoooo07/LeoFinanceOS/pulls) before starting. Use fictional examples only.
+
+Choose **Code → Download ZIP** in a repository, extract it and run `node --test test.cjs` with Node.js 24 or newer. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
+
+**Recent changes** · [Leo Finance OS](https://github.com/Leoooo07/LeoFinanceOS/commits/main/) · [BufferDays](https://github.com/Leoooo07/BufferDays/commits/main/) · [RefundTally](https://github.com/Leoooo07/RefundTally/commits/main/) · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
+
+</details>
 
 All six projects use the MIT license. Development and maintenance include AI assistance.
