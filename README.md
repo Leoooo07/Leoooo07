@@ -6,6 +6,8 @@ I'm Hemant Raut. I work in finance and accounting and build open-source tools fo
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-143f3c) ![Node 24](https://img.shields.io/badge/Node.js-24-177258) ![Offline HTML](https://img.shields.io/badge/HTML-offline-336078) ![MIT](https://img.shields.io/badge/License-MIT-406476)
 
+**Leo Finance OS**  [![Latest release](https://img.shields.io/github/v/release/Leoooo07/LeoFinanceOS?color=177258)](https://github.com/Leoooo07/LeoFinanceOS/releases/latest) [![Checks](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/check.yml) [![Security](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/Leoooo07/LeoFinanceOS/actions/workflows/security.yml)
+
 **Try a 30-second case** · [Will a late receipt put payroll at risk?](https://leoooo07.github.io/Leoooo07/#case) Move the collection date by two days and inspect the cash shortfall.
 
 **Start here** · [Plan around a late payment](https://github.com/Leoooo07/BufferDays) · [Check a missing refund](https://github.com/Leoooo07/RefundTally) · [Match invoices to payments](https://github.com/Leoooo07/PaisePair)
