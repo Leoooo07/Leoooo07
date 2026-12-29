@@ -6,6 +6,12 @@ I turn recurring finance tasks into small, offline tools. I focus on matching pa
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
 
+## MarginBridge · Python and Excel
+
+**[Explore profit drivers](https://leoooo07.github.io/MarginBridge/)** · [Download sample workbook](https://leoooo07.github.io/MarginBridge/sample.xlsx) · [Python source](https://github.com/Leoooo07/MarginBridge/blob/main/marginbridge.py)
+
+Why did operating profit fall by ₹1 lakh when sales grew by ₹2.2 lakh? Test a discount change in the browser or run the Python report across products to reconcile volume, price and costs in Excel.
+
 ## The CFO Challenge
 
 **[Investigate The Missing ₹12 Lakh](https://leoooo07.github.io/The-CFO-Challenge/investigation.html)** · [Play Payroll Friday](https://leoooo07.github.io/The-CFO-Challenge/) · [Source and scoring](https://github.com/Leoooo07/The-CFO-Challenge)
@@ -16,7 +22,7 @@ Six files, twelve documents, one board meeting. Trace the differences, decide wh
 
 **[Will a late receipt put payroll at risk?](https://leoooo07.github.io/Leoooo07/#case)** Compare a one-day delay with a two-day delay. Payroll clears in both cases. Can you spot when cash dips ₹10,000 below the reserve?
 
-## Selected projects
+## Six offline finance tools
 
 All six tools run offline as single HTML files. The demos use fictional records and calculate INR amounts in paise. You can try them without signing in or connecting a bank account.
 
@@ -63,7 +69,7 @@ North Kite owes ₹48,100 across three overdue invoices. Switching to Customers 
 | Accounting | Zoho Books · Tally · SAP · Oracle · Excel |
 | Audit and controls | Ledger review · Bank reconciliation · GST checks · Control testing |
 | Planning | Receivables ageing · Cash flow forecasting · Payment scenarios |
-| Development | JavaScript · HTML · Node.js · GitHub Actions · Regression tests |
+| Development | Python · openpyxl · JavaScript · HTML · Node.js · GitHub Actions · Regression tests |
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-143f3c) ![Node 24](https://img.shields.io/badge/Node.js-24-177258) ![Offline HTML](https://img.shields.io/badge/HTML-offline-336078) ![MIT](https://img.shields.io/badge/License-MIT-406476)
 
@@ -93,7 +99,7 @@ Thanks to [Devesh-Yadav10](https://github.com/Devesh-Yadav10) for two merged fix
 
 **First contribution?** Try adding a regression test for an all-income ledger in [SpendScope](https://github.com/Leoooo07/LeoFinanceOS/blob/main/CONTRIBUTING.md). Check that the category list stays empty, with no division by zero. Check [open work](https://github.com/Leoooo07/LeoFinanceOS/pulls) before starting. Use fictional examples only.
 
-Choose **Code → Download ZIP** in a repository, extract it and run `node --test test.cjs` with Node.js 24 or newer. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
+Choose **Code → Download ZIP** in one of the six offline tool repositories, extract it and run `node --test test.cjs` with Node.js 24 or newer. PaisePair also includes a [command-line interface](https://github.com/Leoooo07/PaisePair#command-line).
 
 **Recent changes** · [Leo Finance OS](https://github.com/Leoooo07/LeoFinanceOS/commits/main/) · [BufferDays](https://github.com/Leoooo07/BufferDays/commits/main/) · [RefundTally](https://github.com/Leoooo07/RefundTally/commits/main/) · [PaisePair](https://github.com/Leoooo07/PaisePair/commits/main/) · [DueLens](https://github.com/Leoooo07/DueLens/commits/main/) · [StatementCheck](https://github.com/Leoooo07/StatementCheck/commits/main/)
 
