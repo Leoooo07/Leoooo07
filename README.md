@@ -2,9 +2,15 @@
 
 **Finance & accounting · Audit · Open-source finance automation**
 
-I turn recurring finance tasks into small, offline tools. I focus on matching payments to invoices, finding errors in bank statements and planning cash around late collections.
+I build finance tools and data pipelines for recurring accounting tasks. I focus on matching payments to invoices, finding errors in bank statements and planning cash around late collections.
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
+
+## LedgerWarehouse · PostgreSQL and Python
+
+**[Explore the warehouse](https://github.com/Leoooo07/LedgerWarehouse)** · [SQL models](https://github.com/Leoooo07/LedgerWarehouse/blob/main/sql/marts.sql) · [June reconciliation](https://github.com/Leoooo07/LedgerWarehouse/blob/main/example/reconciliation.csv)
+
+A ₹2,500 bank shortfall hides four exceptions in this fictional close. Trace the split credit, check which receipt cleared in July and see how the collection queue prioritises ₹1.5 lakh overdue.
 
 ## MarginBridge · Python and Excel
 
@@ -69,7 +75,7 @@ North Kite owes ₹48,100 across three overdue invoices. Switching to Customers 
 | Accounting | Zoho Books · Tally · SAP · Oracle · Excel |
 | Audit and controls | Ledger review · Bank reconciliation · GST checks · Control testing |
 | Planning | Receivables ageing · Cash flow forecasting · Payment scenarios |
-| Development | Python · openpyxl · JavaScript · HTML · Node.js · GitHub Actions · Regression tests |
+| Development | PostgreSQL · SQL · Python · openpyxl · JavaScript · HTML · Node.js · GitHub Actions · Regression tests |
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-143f3c) ![Node 24](https://img.shields.io/badge/Node.js-24-177258) ![Offline HTML](https://img.shields.io/badge/HTML-offline-336078) ![MIT](https://img.shields.io/badge/License-MIT-406476)
 
