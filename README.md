@@ -6,11 +6,11 @@ I turn recurring finance tasks into small, offline tools. I focus on matching pa
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
 
-## The CFO Challenge · Payroll Friday
+## The CFO Challenge
 
-**[Play the 5-minute case](https://leoooo07.github.io/The-CFO-Challenge/)** · [Source and scoring](https://github.com/Leoooo07/The-CFO-Challenge)
+**[Investigate The Missing ₹12 Lakh](https://leoooo07.github.io/The-CFO-Challenge/investigation.html)** · [Play Payroll Friday](https://leoooo07.github.io/The-CFO-Challenge/) · [Source and scoring](https://github.com/Leoooo07/The-CFO-Challenge)
 
-You have ₹14 lakh, six vendor payments and payroll due today. Investigate the evidence, decide what to release and choose a funding plan. Take your score and a printable decision report to the board.
+Six files, twelve documents, one board meeting. Trace the differences, decide which payments to hold and explain what the company can recover. Choose Analyst for a guided case or CFO to work from the inbox. Print your decision report at the end.
 
 ## A 30-second cash flow case
 
