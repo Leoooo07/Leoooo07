@@ -16,6 +16,14 @@ Run `node --test cash-trace.test.cjs` from the repository root with Node.js 24. 
 
 [**Portfolio**](https://hemantlabs.github.io/hemantlabs/) · [**Leo Finance OS**](https://hemantlabs.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/hemantlabs?tab=repositories) · [Contributors](#contributors)
 
+## ControlCrashTest · Put your controls on trial
+
+[![ControlCrashTest. A starter checklist catches 63 of 200 planted errors.](https://raw.githubusercontent.com/hemantlabs/ControlCrashTest/main/preview.png)](https://hemantlabs.github.io/ControlCrashTest/ControlCrashTest.html)
+
+**[Run the test](https://hemantlabs.github.io/ControlCrashTest/ControlCrashTest.html)** · [Source and method](https://github.com/hemantlabs/ControlCrashTest) · [Download](https://github.com/hemantlabs/ControlCrashTest/releases/latest/download/ControlCrashTest.html)
+
+A clean purchase book, 200 planted errors and your set of controls. The seven-control starter checklist catches 63. See which errors slip through, what each fix costs in false alarms and which checks add nothing. Then send your set to a colleague to beat.
+
 ## Audit Duel · Challenge a colleague
 
 [![Audit Duel. One error is hiding in a fictional purchase book.](./audit-duel.png)](https://hemantlabs.github.io/hemantlabs/audit-duel.html)
