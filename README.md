@@ -1,20 +1,16 @@
 # Hemant Raut · Finance & accounting
 
-[![Cash Trace — ₹80,000 in profit, ₹40,000 less cash. Try the interactive case.](./cash-trace.svg)](https://hemantlabs.github.io/hemantlabs/cash-trace.html)
-
 I build open-source finance automation for reconciliation, receivables, refunds and cash planning. The tools help accountants explain a number, trace it to the ledger and decide what to do next.
 
-**[Try Cash Trace](https://hemantlabs.github.io/hemantlabs/cash-trace.html)** · [Inspect the calculations](./cash-trace.html) · [Run the tests](./cash-trace.test.cjs)
-
-A fictional studio earned ₹80,000 but spent ₹40,000 more cash than it received. Can you protect its reserve without delaying supplier payments? Move three sliders, compare the bank ledger with the profit bridge and export your working paper.
-
-<details><summary>How to verify the model</summary>
-
-Run `node --test cash-trace.test.cjs` from the repository root with Node.js 24. The tests compare direct and indirect cash flow across all 17,425 slider combinations. No packages or credentials required.
-
-</details>
-
 [**Portfolio**](https://hemantlabs.github.io/hemantlabs/) · [**Leo Finance OS**](https://hemantlabs.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/hemantlabs?tab=repositories) · [Contributors](#contributors)
+
+## KeepTheBooks · A company run by strangers, here on GitHub
+
+[![The tea company as it stands right now, with the next journal entry waiting.](https://raw.githubusercontent.com/hemantlabs/KeepTheBooks/main/books.svg)](https://github.com/hemantlabs/KeepTheBooks)
+
+**[Record the next entry](https://github.com/hemantlabs/KeepTheBooks)** · [Read the ledger](https://github.com/hemantlabs/KeepTheBooks#the-ledger) · [How it works](https://github.com/hemantlabs/KeepTheBooks#how-it-works)
+
+This picture is live. Something has just happened at a fictional tea company and it needs a journal entry. Open an issue, write the debits and credits, and a bot checks them. Get it right and the accounts change for everyone, with your name in the ledger.
 
 ## ControlCrashTest · Put your controls on trial
 
@@ -35,6 +31,20 @@ Three control totals tell you where to look in a twelve-invoice purchase book. R
 <details><summary>What can be hidden, and how it is tested</summary>
 
 Swapped digits, a duplicate invoice, a wrong GST rate, a bill split below the approval limit, a July receipt booked in June, or a payment to an unconfirmed bank account. The tests plant every error in every eligible invoice across 100 books, 6,204 cases in all. A separate checker, which is not told the answer, must find exactly one error each time.
+
+</details>
+
+## Cash Trace · Profit is not cash
+
+[![Cash Trace — ₹80,000 in profit, ₹40,000 less cash. Try the interactive case.](./cash-trace.svg)](https://hemantlabs.github.io/hemantlabs/cash-trace.html)
+
+**[Try Cash Trace](https://hemantlabs.github.io/hemantlabs/cash-trace.html)** · [Inspect the calculations](./cash-trace.html) · [Run the tests](./cash-trace.test.cjs)
+
+A fictional studio earned ₹80,000 but spent ₹40,000 more cash than it received. Can you protect its reserve without delaying supplier payments? Move three sliders, compare the bank ledger with the profit bridge and export your working paper.
+
+<details><summary>How to verify the model</summary>
+
+Run `node --test cash-trace.test.cjs` from the repository root with Node.js 24. The tests compare direct and indirect cash flow across all 17,425 slider combinations. No packages or credentials required.
 
 </details>
 
