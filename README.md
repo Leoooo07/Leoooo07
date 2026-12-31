@@ -12,6 +12,17 @@ I build open-source finance automation for reconciliation, receivables, refunds 
 
 This picture is live. Something has just happened at a fictional tea company and it needs a journal entry. Open an issue, write the debits and credits, and a bot checks them. Get it right and the accounts change for everyone, with your name in the ledger.
 
+## BooksCI · A spell-check for accounting files
+
+**[See it catch six mistakes](https://github.com/hemantlabs/BooksCI/pull/1/files)** · [Add it to your repository](https://github.com/hemantlabs/BooksCI#add-it-to-your-repository) · [What it checks](https://github.com/hemantlabs/BooksCI#what-it-checks)
+
+```text
+purchases.csv:3   Taxable 33,800.00 plus tax 6,084.00 is 39,884.00, but the total says 39,848.00.
+journal.csv:6     Entry JV-102 does not balance, a gap of 450.00.
+```
+
+A GitHub Action that reads journals, invoice lists and bank statements in a pull request and marks the exact line that is wrong. Setup is one short file.
+
 ## ControlCrashTest · Put your controls on trial
 
 [![ControlCrashTest. A starter checklist catches 63 of 200 planted errors.](https://raw.githubusercontent.com/hemantlabs/ControlCrashTest/main/preview.png)](https://hemantlabs.github.io/ControlCrashTest/ControlCrashTest.html)
