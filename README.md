@@ -1,8 +1,18 @@
-# Hi, I'm Hemant Raut
+# Hemant Raut · Finance & accounting
 
-**Finance & accounting · Audit · Open-source finance automation**
+[![Cash Trace — ₹80,000 in profit, ₹40,000 less cash. Try the interactive case.](./cash-trace.svg)](https://leoooo07.github.io/Leoooo07/cash-trace.html)
 
-I build finance tools and data pipelines for recurring accounting tasks. I focus on matching payments to invoices, finding errors in bank statements and planning cash around late collections.
+I build open-source tools for accountants who need to explain a number, trace it to the ledger and decide what to do next.
+
+**[Try Cash Trace](https://leoooo07.github.io/Leoooo07/cash-trace.html)** · [Inspect the calculations](./cash-trace.html) · [Run the tests](./cash-trace.test.cjs)
+
+A fictional studio earned ₹80,000 but spent ₹40,000 more cash than it received. Can you protect its reserve without delaying supplier payments? Move three sliders, compare the bank ledger with the profit bridge and export your working paper.
+
+<details><summary>How to verify the model</summary>
+
+Run `node --test cash-trace.test.cjs` from the repository root with Node.js 24. The tests compare direct and indirect cash flow across all 17,425 slider combinations. No packages or credentials required.
+
+</details>
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
 

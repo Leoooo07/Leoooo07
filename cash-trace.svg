@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 346" role="img" aria-labelledby="title">
+<title id="title">Cash Trace. From 80,000 rupees in profit to a 40,000 rupee cash decline</title>
+<rect width="1080" height="346" fill="#0b3332" rx="20"/>
+<g font-family="Arial,sans-serif" fill="#faf7ec">
+<text x="42" y="50" font-family="monospace" font-size="17" letter-spacing="3" fill="#adf7ce">HEMANT RAUT / FINANCE LAB</text>
+<text x="42" y="126" font-size="52" font-family="Georgia,serif">Profit up.</text>
+<text x="42" y="182" font-size="52" font-family="Georgia,serif">Cash down.</text>
+<text x="44" y="225" font-size="20">Can you protect the reserve?</text>
+<rect x="42" y="263" width="221" height="49" rx="24" fill="#adf7ce"/>
+<text x="66" y="294" font-weight="bold" font-size="18" fill="#0b3332">Try Cash Trace →</text>
+<text x="484" y="50" font-size="15" font-family="monospace" letter-spacing="2">MONTH-END BRIDGE / INR THOUSANDS</text>
+<path d="M468 205H1040" stroke="#9cbbb1"/><path d="M556 109H600 M674 241H718 M910 253H954" stroke="#c3d8cf" stroke-dasharray="4 4"/>
+<rect x="482" y="109" width="74" height="96" rx="3" fill="#adf7ce"/><text x="519" y="97" text-anchor="middle" font-size="22">+80</text><text x="519" y="316" text-anchor="middle" font-size="16">Profit</text>
+<rect x="600" y="109" width="74" height="132" rx="3" fill="#ffb47e"/><text x="637" y="97" text-anchor="middle" font-size="22">-110</text><text x="637" y="316" text-anchor="middle" font-size="16">Due in</text>
+<rect x="718" y="205" width="74" height="36" rx="3" fill="#adf7ce"/><text x="755" y="275" text-anchor="middle" font-size="22">+30</text><text x="755" y="316" text-anchor="middle" font-size="16">Due out</text>
+<rect x="836" y="205" width="74" height="48" rx="3" fill="#ffb47e"/><text x="873" y="281" text-anchor="middle" font-size="22">-40</text><text x="873" y="316" text-anchor="middle" font-size="16">Equipment</text>
+<rect x="954" y="205" width="74" height="48" rx="3" fill="#ffb47e"/><text x="991" y="281" text-anchor="middle" font-size="22">-40</text><text x="991" y="316" text-anchor="middle" font-size="16">Change</text></g></svg>
