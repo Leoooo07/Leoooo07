@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit Duel · Plant one error, challenge a colleague</title>
+<meta name="description" content="One planted error in a fictional purchase book. Use three control totals to find it, then hide one of your own and send the link to a colleague.">
+<meta property="og:title" content="Audit Duel: can you find the planted error?">
+<meta property="og:description" content="One purchase book, three control totals, one error. No sign-in.">
+<meta property="og:image" content="https://leoooo07.github.io/Leoooo07/audit-duel.png">
+<meta property="og:url" content="https://leoooo07.github.io/Leoooo07/audit-duel.html">
+<meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:auto;padding:24px 5vw 42px;max-width:1260px;background:#f6f4eb;color:#103632;font:16px/1.5 system-ui}
+nav,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{border-bottom:1px solid #afbbb2;padding-bottom:17px}a{color:inherit;text-underline-offset:4px}
+small,nav,.tag{font:600 13px/1.6 monospace;letter-spacing:.03em}h1{font:normal clamp(40px,5.2vw,74px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:34px 0 14px}h2{font:normal 28px/1.2 Georgia,serif;letter-spacing:-.02em;margin:6px 0 10px}p{max-width:72ch;margin:8px 0}
+button{font:600 14px/1.4 system-ui;background:transparent;color:inherit;border:1px solid #7e9890;padding:10px 16px;border-radius:30px;cursor:pointer}button[aria-pressed=true]{background:#154741;color:#fff}@media(hover:hover){button:not([aria-pressed=true]):not(.main):not(:disabled):hover{background:#dfeae1}}button:disabled{opacity:.45;cursor:not-allowed}button.main{background:#0b4842;color:#fff;border-color:#0b4842}button.main:hover{background:#146052}button.main:disabled{background:#7b918b}
+button:focus-visible,select:focus-visible,textarea:focus-visible,h2:focus-visible{outline:3px solid #de7800;outline-offset:2px}
+.tabs{display:flex;gap:8px;margin:20px 0}.dark{background:#0b3332;color:#fff;border-radius:20px;padding:clamp(18px,3vw,32px)}.dark small{color:#adf7ce}
+.totals{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.totals div{background:#174645;border-radius:14px;padding:16px}.totals b{display:block;font:500 clamp(24px,3vw,36px)/1.3 Georgia,serif;font-variant-numeric:tabular-nums}.totals .off b{color:#ffbe83}.totals .ok b{color:#adf7ce}.totals span{font-size:14px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;margin:18px 0;font-variant-numeric:tabular-nums}th{font:600 12px monospace;text-align:left;padding:12px 10px;color:#46625c;border-bottom:1px solid #d9ded5}td{padding:9px 10px;border-bottom:1px solid #e8ebe4;font-size:15px}td.n,th.n{text-align:right}td small{display:block;color:#557069;font-weight:400}tr.sel td{background:#e3f1e6}tr.hit td{background:#ffe7cf}td button{padding:7px 13px;white-space:nowrap}
+.ev{background:#eef4ec;font-size:14px}.ev td{padding:12px 16px}.panel{background:#fff;border:1px solid #d9ded5;border-radius:20px;padding:clamp(18px,3vw,30px);margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.grid button{border-radius:14px;text-align:left;padding:14px}.grid small{display:block;font:400 13px/1.45 system-ui;letter-spacing:0;margin-top:3px}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}textarea{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #839993;border-radius:8px;font:13px/1.5 monospace;color:inherit;background:#f6f4eb}#msg:empty{display:none}#msg{padding:12px 16px;border-radius:12px;background:#ffe7cf;margin-top:12px}.score{font:500 56px/1.1 Georgia,serif}details{border-block:1px solid #b7c3b9;padding:14px 0;margin:22px 0}summary{cursor:pointer;font-weight:bold}footer{font-size:14px}
+@media(max-width:760px){.totals,.grid{grid-template-columns:1fr}.totals div{padding:12px 14px}.totals b{font-size:24px}thead{display:none}table,tbody,caption{display:block}tr{display:grid;grid-template-columns:1fr 1fr 1fr;padding:12px;border-bottom:1px solid #d9ded5;gap:2px 8px}td{border:0;padding:2px 0;font-size:14px}td.n{text-align:left}td.v{grid-column:1/-1;font-weight:600}td.act{grid-column:1/-1;padding-top:6px}td[data-l]:before{content:attr(data-l);display:block;font:600 11px monospace;color:#557069}tr.sel{background:#e3f1e6}tr.hit{background:#ffe7cf}tr.ev{display:block}h1{margin-top:24px}nav span{display:none}}
+</style></head><body>
+<nav><a href="./">← Hemant Raut</a><span>AUDIT DUEL / 02</span><a href="https://github.com/Leoooo07/Leoooo07/blob/main/audit-duel.html">Source ↗</a></nav>
+<h1 id="title">One error is hiding here.</h1>
+<p id="intro"></p>
+<div class="tabs"><button id="tplay" aria-pressed="true">Find an error</button><button id="tplant" aria-pressed="false">Plant one for a colleague</button></div>
+<div class="dark"><small id="book"></small><h2>Start with the control totals</h2><p>Each compares the purchase book with an outside record. A difference tells you where to look.</p><div class="totals" id="totals"></div></div>
+<div id="plant" class="panel" hidden><small>STEP 1</small><h2>Choose your error</h2><div class="grid" id="traps"></div><p><b>Step 2.</b> Pick an invoice in the book below. <button id="fresh">Deal another book</button></p></div>
+<table><caption style="text-align:left;padding:14px 10px 0"><b>Purchase book, June 2026</b> · approval limit ₹50,000 including GST</caption><thead><tr><th>Invoice</th><th>Date</th><th>Vendor</th><th class="n">Taxable</th><th class="n">GST %</th><th class="n">GST</th><th class="n">Total</th><th>Approved</th><th>Action</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="panel" id="work"><div id="playbox"><div class="bar"><h2>Report your finding</h2><span class="tag" id="left"></span></div><p id="picked">Select an invoice above. Opening evidence costs 10 points. A wrong report costs 25.</p><div class="grid" id="finds"></div><div class="actions"><button id="open">Open evidence</button><button class="main" id="report">Report finding</button></div><div id="msg" role="status"></div></div>
+<div id="done" hidden></div></div>
+<details><summary>How it works</summary><p>The book holds twelve genuine purchases and one planted error. Goods received, contracted GST rates and confirmed bank payments come from separate fictional records, so the control totals move only when the book disagrees with them. Some errors leave every total intact. Those need a careful read of the book.</p><p>The challenge link holds a short code for the book, the error and an optional score to beat. The code hides the answer from a casual reader but is not encryption. Scores are not verified. Nothing you do here is sent anywhere.</p></details>
+<footer>Fictional company, vendors and amounts · GST rates are set by the case.<a href="https://leoooo07.github.io/The-CFO-Challenge/investigation.html">Bigger case · The Missing ₹12 Lakh →</a></footer>
+<script>
+// Whole INR throughout. Taxable values are multiples of 100, so 5% and 18% GST stay exact.
+const LIMIT=50000,PULLS=5,TRIES=3;
+const VENDORS=[['Kaveri Beans','Green coffee',5,'4417',61200],['Northline Freight','Freight',5,'2280',18400],['Copperleaf Studio','Packaging design',18,'9034',27500],['Saffron Print','Printed cartons',18,'1156',33800],['Blue Ink Office','Stationery',18,'7702',4300],['Harbour Tech','Till support',18,'6641',52600],['Tamarind Foods','Syrups',5,'3098',12700],['Monsoon Clean','Cleaning',18,'5523',9600],['Granite Rentals','Roaster hire',18,'8810',71400],['Lotus Security','Night guard',18,'1947',22300],['Cedar Repairs','Grinder service',18,'6075',14900],['Milkway Dairy','Milk supply',5,'3361',41500]];
+const TRAPS=[['Swapped digits','Two digits change places in the invoice total.'],['Duplicate invoice','The same bill enters twice with a slightly different number.'],['Wrong GST rate','The book uses a rate the contract does not.'],['Split to avoid approval','One large bill becomes two below the limit.'],['Booked too early','Goods arrived in July but sit in June.'],['Changed bank account','The payment went to an unconfirmed account.']];
+const gstOf=(t,r)=>t*r/100;
+const approver=total=>total>=LIMIT?'CFO':'Manager';
+function rng(a){return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function makeBook(seed){
+  if(!Number.isInteger(seed)||seed<0||seed>99)throw new RangeError('Unknown book');
+  const next=rng(seed*7919+17),used=new Set();
+  const rows=VENDORS.map(([vendor,item,rate,acct,base],i)=>{
+    let taxable;do taxable=base+100*Math.floor(next()*70);while(used.has(taxable));used.add(taxable);
+    const gst=gstOf(taxable,rate),total=taxable+gst;
+    return{id:i,vendor,item,rate,taxable,gst,total,approved:approver(total),day:2+Math.floor(next()*24),no:'INV-'+(1100+i*61+Math.floor(next()*60)),ev:{received:0,rate,acct,paidTo:acct,paid:total,genuine:true}};
+  });
+  rows.forEach(r=>r.ev.received=Math.max(1,r.day-1));
+  return rows.sort((a,b)=>a.day-b.day||a.id-b.id);
+}
+function swapDigits(n){
+  const d=[...String(n)];
+  for(let i=1;i<d.length-1;i++)if(d[i]!==d[i+1]){[d[i],d[i+1]]=[d[i+1],d[i]];return Number(d.join(''))}
+  return n;
+}
+function eligible(row,trap){
+  if(trap===0){const s=swapDigits(row.total);return s!==row.total&&approver(s)===row.approved}
+  if(trap===2){const r=row.rate===18?5:18;return approver(row.taxable+gstOf(row.taxable,r))===row.approved}
+  if(trap===3)return row.total>=LIMIT&&row.total<LIMIT*1.8;
+  return true;
+}
+function plantError(book,trap,id){
+  const rows=book.map(r=>({...r,ev:{...r.ev}})),i=rows.findIndex(r=>r.id===id),r=rows[i];
+  if(!r||!TRAPS[trap]||!eligible(r,trap))return null;
+  const answer=[id];
+  if(trap===0)r.total=swapDigits(r.total);
+  if(trap===1){const day=Math.min(28,r.day+3);rows.push({...r,id:20,no:r.no.replace('-','/'),day,ev:{...r.ev,received:0,genuine:false}});answer.push(20)}
+  if(trap===2){r.rate=r.rate===18?5:18;r.gst=gstOf(r.taxable,r.rate);r.total=r.taxable+r.gst;r.ev.paid=r.total}
+  if(trap===3){
+    const first=Math.round(r.taxable*.54/100)*100,second=r.taxable-first,part=(t,no,id)=>{const gst=gstOf(t,r.rate);return{...r,id,no,taxable:t,gst,total:t+gst,approved:'Manager',ev:{...r.ev,paid:t+gst}}};
+    rows.splice(i,1,part(first,r.no+'A',id),part(second,r.no+'B',21));answer.push(21);
+  }
+  if(trap===4)r.ev.received=32;
+  if(trap===5)r.ev.paidTo=String((Number(r.ev.acct)*7+1234)%9000+1000);
+  return{rows:rows.sort((a,b)=>a.day-b.day||a.id-b.id),trap,answer};
+}
+function controls(rows){
+  let goods=0,tax=0,bank=0;
+  for(const r of rows){
+    goods+=r.taxable-(r.ev.genuine&&r.ev.received<=30?r.taxable:0);
+    tax+=r.gst-gstOf(r.taxable,r.ev.rate);
+    bank+=r.total-(r.ev.paidTo===r.ev.acct?r.ev.paid:0);
+  }
+  return{goods,tax,bank};
+}
+// The link code: book, trap, invoice and optional score to beat, scrambled with a check character.
+const SPAN=100*6*12*21,MOD=1000003,MUL=7919,ADD=424243;
+const INV=(()=>{let r=1,b=MUL,e=MOD-2;while(e){if(e&1)r=r*b%MOD;b=b*b%MOD;e=Math.floor(e/2)}return r})();
+const checkChar=s=>([...s].reduce((a,c,i)=>a+(i+3)*parseInt(c,36),0)%36).toString(36);
+function encode({seed,trap,id,target=0}){
+  const x=((seed*6+trap)*12+id)*21+target/5,s=((x*MUL+ADD)%MOD).toString(36).padStart(4,'0');
+  return s+checkChar(s);
+}
+function decode(code){
+  if(!/^[0-9a-z]{5}$/.test(code)||checkChar(code.slice(0,4))!==code[4])return null;
+  const y=parseInt(code.slice(0,4),36);if(y>=MOD)return null;
+  let x=((y-ADD+MOD)%MOD)*INV%MOD;if(x>=SPAN)return null;
+  const target=x%21*5;x=Math.floor(x/21);const id=x%12;x=Math.floor(x/12);
+  const c={seed:Math.floor(x/6),trap:x%6,id,target};
+  return plantError(makeBook(c.seed),c.trap,c.id)?c:null;
+}
+function daily(date){
+  const n=Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/864e5),next=rng(n);
+  const seed=n%100,trap=Math.floor(next()*6),book=makeBook(seed).filter(r=>eligible(r,trap));
+  return{seed,trap,id:book[Math.floor(next()*book.length)].id,target:0};
+}
+const scoreOf=(pulls,wrong)=>Math.max(5,100-10*pulls-25*wrong);
+const el=id=>document.getElementById(id);
+const inr=n=>(n<0?'−':'')+'₹'+Math.abs(n).toLocaleString('en-IN');
+const HOME='https://leoooo07.github.io/Leoooo07/audit-duel.html';
+let mode='play',game,origin,opened,wrong,over,row,find,seed=7,trap=null,plantId=null;
+function start(c,from){mode='play';origin=from;game={...plantError(makeBook(c.seed),c.trap,c.id),c};opened=new Set();wrong=0;over=false;row=null;find=null;el('msg').textContent='';draw()}
+const dateOf=d=>d>30?(d-30)+' Jul':d+' Jun';
+function draw(){
+  const play=mode==='play',book=makeBook(seed),made=play?game:trap!==null&&plantId!==null?plantError(book,trap,plantId):null;
+  const rows=made?made.rows:book,c=controls(rows);
+  el('tplay').setAttribute('aria-pressed',String(play));el('tplant').setAttribute('aria-pressed',String(!play));
+  el('title').textContent=play?'One error is hiding here.':'Hide one error.';
+  el('plant').hidden=play;el('playbox').hidden=!play||over;el('done').hidden=play?!over:!made;
+  el('book').textContent=play?(origin==='link'?'CHALLENGE FROM A COLLEAGUE':origin==='daily'?'TODAY’S CASE':'PRACTICE CASE'):'YOUR BOOK / '+String(seed).padStart(2,'0');
+  el('intro').textContent=play?(origin==='link'?'A colleague planted one error in this purchase book.'+(game.c.target?' Score to beat: '+game.c.target+'.':'')+' Can you find it?':'Someone planted one error in a coffee roaster’s purchase book. Read the control totals, choose what to inspect and report what you find.'):'Choose an error and an invoice. You get a link that opens the altered book for your colleague, without the answer.';
+  el('totals').innerHTML=[['Goods received in June','goods','Book above receipts'],['Contracted GST','tax','Book against contracts'],['Confirmed bank payments','bank','Book against confirmed accounts']].map(([t,k,d])=>'<div class="'+(c[k]?'off':'ok')+'"><span>'+t+'</span><b>'+(c[k]?inr(c[k]):'Agrees')+'</b><span>'+(c[k]?d:'No difference')+'</span></div>').join('');
+  el('rows').innerHTML=rows.map(r=>{
+    const hit=(play?over:!!made)&&made.answer.includes(r.id),can=play?!over:trap!==null&&r.id<12&&eligible(book.find(b=>b.id===r.id)||r,trap),on=play?row===r.id:plantId===r.id;
+    return'<tr class="'+(hit?'hit':on?'sel':'')+'"><td data-l="Invoice">'+r.no+'</td><td data-l="Date">'+dateOf(r.day)+'</td><td class="v">'+r.vendor+'<small>'+r.item+'</small></td><td class="n" data-l="Taxable">'+inr(r.taxable)+'</td><td class="n" data-l="GST %">'+r.rate+'%</td><td class="n" data-l="GST">'+inr(r.gst)+'</td><td class="n" data-l="Total">'+inr(r.total)+'</td><td data-l="Approved">'+r.approved+'</td><td class="act"><button data-row="'+r.id+'" aria-pressed="'+on+'" aria-label="'+(play?'Select ':'Plant in ')+r.no+' '+r.vendor+'"'+(can?'':' disabled')+'>'+(play?'Select':'Plant here')+'</button></td></tr>'+
+    (play&&opened.has(r.id)?'<tr class="ev"><td colspan="9"><b>Evidence for '+r.no+'</b> · '+evidence(r)+'</td></tr>':'')}).join('');
+  document.querySelectorAll('[data-row]').forEach(b=>b.onclick=()=>{const id=Number(b.dataset.row);if(play)row=id;else plantId=id;draw();const again=document.querySelector('[data-row="'+id+'"]');if(again)again.focus({preventScroll:true});if(innerWidth<=760)el('work').scrollIntoView({block:'start'})});
+  if(play&&!over){
+    const r=rows.find(r=>r.id===row);
+    el('left').textContent=(PULLS-opened.size)+' evidence files · '+(TRIES-wrong)+(TRIES-wrong===1?' report left':' reports left');
+    el('picked').textContent=r?'Selected: '+r.no+', '+r.vendor+', '+inr(r.total)+'. What is wrong with it?':'Select an invoice above. Opening evidence costs 10 points. A wrong report costs 25.';
+    el('open').disabled=!r||opened.has(row)||opened.size>=PULLS;el('report').disabled=!r||find===null;
+    pickList('finds',find,i=>{find=i;draw()});
+  }
+  if(!play){
+    pickList('traps',trap,i=>{trap=i;if(plantId!==null&&!eligible(book.find(r=>r.id===plantId),i))plantId=null;draw()});
+    if(made)share('done','<small>STEP 3</small><h2>Send your challenge</h2><p>'+tell(made,book)+' '+moved(c)+'</p>',{seed,trap,id:plantId,target:0},'I hid one error in this purchase book. Can you find it?');
+  }
+}
+function pickList(id,chosen,go){
+  el(id).innerHTML=TRAPS.map(([t,d],i)=>'<button data-i="'+i+'" aria-pressed="'+(chosen===i)+'">'+t+'<small>'+d+'</small></button>').join('');
+  el(id).querySelectorAll('button').forEach(b=>b.onclick=()=>{go(Number(b.dataset.i));el(id).querySelector('[data-i="'+b.dataset.i+'"]').focus({preventScroll:true})});
+}
+const evidence=r=>'Goods received: '+(r.ev.genuine?dateOf(r.ev.received):'no second receipt found')+' · Contract GST: '+r.ev.rate+'% · Bank paid '+inr(r.ev.paid)+' to account ending '+r.ev.paidTo+' (confirmed account: '+r.ev.acct+')';
+const moved=c=>{const n=[['goods received',c.goods],['GST',c.tax],['bank',c.bank]].filter(x=>x[1]).map(x=>x[0]);return n.length?'Your colleague will see a difference in: '+n.join(', ')+'.':'Every control total still agrees, so this one is hard to spot.'};
+function tell(g,book){
+  const a=g.rows.find(r=>r.id===g.answer[0]),b=g.rows.find(r=>r.id===g.answer[1]),was=book.find(r=>r.id===g.answer[0]);
+  return[()=>a.no+' shows '+inr(a.total)+', but '+inr(a.taxable)+' plus '+inr(a.gst)+' is '+inr(was.total)+'. The '+inr(Math.abs(a.total-was.total))+' difference divides by 9, a common sign of swapped digits.',
+    ()=>a.no+' and '+b.no+' are the same '+a.vendor+' bill for '+inr(a.total)+'. Only one delivery supports them.',
+    ()=>a.no+' uses '+a.rate+'% GST. The contract with '+a.vendor+' says '+a.ev.rate+'%, a '+inr(Math.abs(a.gst-was.gst))+' difference in tax.',
+    ()=>a.no+' and '+b.no+' were one '+inr(was.total)+' bill from '+a.vendor+'. Split in two, neither part reached the CFO.',
+    ()=>'Goods for '+a.no+' from '+a.vendor+' arrived on '+dateOf(a.ev.received)+'. The '+inr(a.taxable)+' purchase belongs in July.',
+    ()=>'Payment for '+a.no+' went to an account ending '+a.ev.paidTo+'. '+a.vendor+' confirmed '+a.ev.acct+'. Call the vendor on a known number before paying again.'][g.trap]();
+}
+function finish(won){
+  over=true;draw();
+  const s=won?scoreOf(opened.size,wrong):0,t=game.c.target,line=won?s+'/100 '+'📂'.repeat(opened.size)+'❌'.repeat(wrong)+'✅':'';
+  share('done','<small>'+(won?'ERROR FOUND':'CASE CLOSED')+'</small>'+(won?'<div class="score">'+s+'<span style="font-size:22px"> / 100</span></div>':'')+'<h2 tabindex="-1" id="res">'+TRAPS[game.trap][0]+'</h2><p>'+tell(game,makeBook(game.c.seed))+'</p>'+(won&&t?'<p><b>'+(s>t?'You beat their score of '+t+'.':s===t?'You matched their score of '+t+'.':'Their score of '+t+' stands.')+'</b></p>':'')+'<p>Pass this case on, or plant a harder one.</p>',{...game.c,target:s},won?'Audit Duel: I found the planted error. '+line+' Can you beat it?':'Audit Duel: this planted error got past me. Can you find it?',true);
+  el('res').focus();
+}
+function share(id,html,c,text,replay){
+  const url=HOME+'#d='+encode(c);
+  el(id).innerHTML=html+'<div class="actions"><button class="main" id="copy">Copy challenge link</button>'+(typeof navigator!=='undefined'&&navigator.share?'<button id="send">Share…</button>':'')+(replay?'<button id="mine">Plant your own error</button><button id="again">Try another case</button>':'<button id="test">Preview as your colleague</button>')+'<span role="status" id="note"></span></div><textarea id="manual" readonly rows="3" aria-label="Challenge message for manual copying" hidden></textarea>';
+  el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text+'\n'+url);el('note').textContent='Copied. Paste it to a colleague.'}catch{const m=el('manual');m.value=text+'\n'+url;m.hidden=false;m.focus();m.select();el('note').textContent='Copy the selected message.'}};
+  if(el('send'))el('send').onclick=()=>navigator.share({title:'Audit Duel',text,url}).catch(()=>{});
+  if(replay){el('mine').onclick=plantMode;el('again').onclick=()=>{const n=Math.floor(Math.random()*100),k=Math.floor(Math.random()*6),b=makeBook(n).filter(r=>eligible(r,k));start({seed:n,trap:k,id:b[Math.floor(Math.random()*b.length)].id,target:0},'practice');scrollTo(0,0)}}
+  else el('test').onclick=()=>{start(c,'link');scrollTo(0,0)};
+}
+function plantMode(){mode='plant';seed=Math.floor(Math.random()*100);trap=null;plantId=null;draw();scrollTo(0,0)}
+function load(){const h=location.hash,c=h.startsWith('#d=')?decode(h.slice(3)):null;start(c||daily(new Date()),c?'link':'daily');if(h.startsWith('#d=')&&!c)el('msg').textContent='That challenge link is incomplete, so this is today’s case instead.';if(h==='#plant')plantMode()}
+if(typeof document!=='undefined'){
+  el('tplay').onclick=()=>{if(mode!=='play'){mode='play';draw();if(over)finish(game.won)}};el('tplant').onclick=plantMode;el('fresh').onclick=()=>{seed=(seed+1)%100;plantId=null;draw()};
+  el('open').onclick=()=>{opened.add(row);draw();const r=game.rows.find(r=>r.id===row);el('msg').textContent=r.no+' · '+evidence(r)};
+  el('report').onclick=()=>{
+    const place=game.answer.includes(row),kind=find===game.trap;
+    if(place&&kind){game.won=true;return finish(true)}
+    wrong++;if(wrong>=TRIES){game.won=false;return finish(false)}
+    el('msg').textContent=place?'Right invoice, wrong finding. Look at it again.':kind?'That kind of error is here, but not on this invoice.':'Neither the invoice nor the finding fits. Return to the control totals.';draw();
+  };
+  addEventListener('hashchange',load);load();
+}
+</script></body></html>
