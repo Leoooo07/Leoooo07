@@ -9,6 +9,7 @@ targets = {name+'/'+name+'.html': name for name in [
 ]}
 targets['LeoFinanceOS/LeoFinanceOS.html']='Leo Finance OS'
 targets['Leoooo07/']='Hemant Raut'
+targets['Leoooo07/audit-duel.html']='Audit Duel'
 
 def check(item):
     path, title = item

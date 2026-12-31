@@ -16,6 +16,20 @@ Run `node --test cash-trace.test.cjs` from the repository root with Node.js 24. 
 
 [**Portfolio**](https://leoooo07.github.io/Leoooo07/) · [**Leo Finance OS**](https://leoooo07.github.io/LeoFinanceOS/LeoFinanceOS.html) · [Repositories](https://github.com/Leoooo07?tab=repositories) · [Contributors](#contributors)
 
+## Audit Duel · Challenge a colleague
+
+[![Audit Duel. One error is hiding in a fictional purchase book.](./audit-duel.png)](https://leoooo07.github.io/Leoooo07/audit-duel.html)
+
+**[Find today’s error](https://leoooo07.github.io/Leoooo07/audit-duel.html)** · [Plant one for a colleague](https://leoooo07.github.io/Leoooo07/audit-duel.html#plant) · [Run the tests](./audit-duel.test.cjs)
+
+Three control totals tell you where to look in a twelve-invoice purchase book. Report the error, then hide one of your own and send the link. Your colleague gets the altered book without the answer. No sign-in or server.
+
+<details><summary>What can be hidden, and how it is tested</summary>
+
+Swapped digits, a duplicate invoice, a wrong GST rate, a bill split below the approval limit, a July receipt booked in June, or a payment to an unconfirmed bank account. The tests plant every error in every eligible invoice across 100 books, 6,204 cases in all. A separate checker, which is not told the answer, must find exactly one error each time.
+
+</details>
+
 ## LedgerWarehouse · PostgreSQL, Python and Power BI
 
 **[Power BI project and preview](https://github.com/Leoooo07/LedgerWarehouse/blob/main/powerbi/README.md)** · **[Explore the warehouse](https://github.com/Leoooo07/LedgerWarehouse)** · [SQL models](https://github.com/Leoooo07/LedgerWarehouse/blob/main/sql/marts.sql) · [June reconciliation](https://github.com/Leoooo07/LedgerWarehouse/blob/main/example/reconciliation.csv)
