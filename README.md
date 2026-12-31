@@ -2,7 +2,7 @@
 
 [![Cash Trace — ₹80,000 in profit, ₹40,000 less cash. Try the interactive case.](./cash-trace.svg)](https://hemantlabs.github.io/hemantlabs/cash-trace.html)
 
-I build open-source tools for accountants who need to explain a number, trace it to the ledger and decide what to do next.
+I build open-source finance automation for reconciliation, receivables, refunds and cash planning. The tools help accountants explain a number, trace it to the ledger and decide what to do next.
 
 **[Try Cash Trace](https://hemantlabs.github.io/hemantlabs/cash-trace.html)** · [Inspect the calculations](./cash-trace.html) · [Run the tests](./cash-trace.test.cjs)
 
