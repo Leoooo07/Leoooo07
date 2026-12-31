@@ -4,8 +4,8 @@
 <meta name="description" content="One planted error in a fictional purchase book. Use three control totals to find it, then hide one of your own and send the link to a colleague.">
 <meta property="og:title" content="Audit Duel: can you find the planted error?">
 <meta property="og:description" content="One purchase book, three control totals, one error. No sign-in.">
-<meta property="og:image" content="https://leoooo07.github.io/Leoooo07/audit-duel.png">
-<meta property="og:url" content="https://leoooo07.github.io/Leoooo07/audit-duel.html">
+<meta property="og:image" content="https://hemantlabs.github.io/hemantlabs/audit-duel.png">
+<meta property="og:url" content="https://hemantlabs.github.io/hemantlabs/audit-duel.html">
 <meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}[hidden]{display:none!important}body{margin:auto;padding:24px 5vw 42px;max-width:1260px;background:#f6f4eb;color:#103632;font:16px/1.5 system-ui}
@@ -21,7 +21,7 @@ table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;ove
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}textarea{display:block;width:100%;margin-top:10px;padding:10px;border:1px solid #839993;border-radius:8px;font:13px/1.5 monospace;color:inherit;background:#f6f4eb}#msg:empty{display:none}#msg{padding:12px 16px;border-radius:12px;background:#ffe7cf;margin-top:12px}.score{font:500 56px/1.1 Georgia,serif}details{border-block:1px solid #b7c3b9;padding:14px 0;margin:22px 0}summary{cursor:pointer;font-weight:bold}footer{font-size:14px}
 @media(max-width:760px){.totals,.grid{grid-template-columns:1fr}.totals div{padding:12px 14px}.totals b{font-size:24px}thead{display:none}table,tbody,caption{display:block}tr{display:grid;grid-template-columns:1fr 1fr 1fr;padding:12px;border-bottom:1px solid #d9ded5;gap:2px 8px}td{border:0;padding:2px 0;font-size:14px}td.n{text-align:left}td.v{grid-column:1/-1;font-weight:600}td.act{grid-column:1/-1;padding-top:6px}td[data-l]:before{content:attr(data-l);display:block;font:600 11px monospace;color:#557069}tr.sel{background:#e3f1e6}tr.hit{background:#ffe7cf}tr.ev{display:block}h1{margin-top:24px}nav span{display:none}}
 </style></head><body>
-<nav><a href="./">← Hemant Raut</a><span>AUDIT DUEL / 02</span><a href="https://github.com/Leoooo07/Leoooo07/blob/main/audit-duel.html">Source ↗</a></nav>
+<nav><a href="./">← Hemant Raut</a><span>AUDIT DUEL / 02</span><a href="https://github.com/hemantlabs/hemantlabs/blob/main/audit-duel.html">Source ↗</a></nav>
 <h1 id="title">One error is hiding here.</h1>
 <p id="intro"></p>
 <div class="tabs"><button id="tplay" aria-pressed="true">Find an error</button><button id="tplant" aria-pressed="false">Plant one for a colleague</button></div>
@@ -31,7 +31,7 @@ table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;ove
 <div class="panel" id="work"><div id="playbox"><div class="bar"><h2>Report your finding</h2><span class="tag" id="left"></span></div><p id="picked">Select an invoice above. Opening evidence costs 10 points. A wrong report costs 25.</p><div class="grid" id="finds"></div><div class="actions"><button id="open">Open evidence</button><button class="main" id="report">Report finding</button></div><div id="msg" role="status"></div></div>
 <div id="done" hidden></div></div>
 <details><summary>How it works</summary><p>The book holds twelve genuine purchases and one planted error. Goods received, contracted GST rates and confirmed bank payments come from separate fictional records, so the control totals move only when the book disagrees with them. Some errors leave every total intact. Those need a careful read of the book.</p><p>The challenge link holds a short code for the book, the error and an optional score to beat. The code hides the answer from a casual reader but is not encryption. Scores are not verified. Nothing you do here is sent anywhere.</p></details>
-<footer>Fictional company, vendors and amounts · GST rates are set by the case.<a href="https://leoooo07.github.io/The-CFO-Challenge/investigation.html">Bigger case · The Missing ₹12 Lakh →</a></footer>
+<footer>Fictional company, vendors and amounts · GST rates are set by the case.<a href="https://hemantlabs.github.io/The-CFO-Challenge/investigation.html">Bigger case · The Missing ₹12 Lakh →</a></footer>
 <script>
 // Whole INR throughout. Taxable values are multiples of 100, so 5% and 18% GST stay exact.
 const LIMIT=50000,PULLS=5,TRIES=3;
@@ -110,7 +110,7 @@ function daily(date){
 const scoreOf=(pulls,wrong)=>Math.max(5,100-10*pulls-25*wrong);
 const el=id=>document.getElementById(id);
 const inr=n=>(n<0?'−':'')+'₹'+Math.abs(n).toLocaleString('en-IN');
-const HOME='https://leoooo07.github.io/Leoooo07/audit-duel.html';
+const HOME='https://hemantlabs.github.io/hemantlabs/audit-duel.html';
 let mode='play',game,origin,opened,wrong,over,row,find,seed=7,trap=null,plantId=null;
 function start(c,from){mode='play';origin=from;game={...plantError(makeBook(c.seed),c.trap,c.id),c};opened=new Set();wrong=0;over=false;row=null;find=null;el('msg').textContent='';draw()}
 const dateOf=d=>d>30?(d-30)+' Jul':d+' Jun';

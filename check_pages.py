@@ -3,13 +3,13 @@ import concurrent.futures
 import time
 import urllib.request
 
-base = 'https://leoooo07.github.io/'
+base = 'https://hemantlabs.github.io/'
 targets = {name+'/'+name+'.html': name for name in [
     'PaisePair','StatementCheck','DueLens','RefundTally','BufferDays','LeoFinanceOS'
 ]}
 targets['LeoFinanceOS/LeoFinanceOS.html']='Leo Finance OS'
-targets['Leoooo07/']='Hemant Raut'
-targets['Leoooo07/audit-duel.html']='Audit Duel'
+targets['hemantlabs/']='Hemant Raut'
+targets['hemantlabs/audit-duel.html']='Audit Duel'
 
 def check(item):
     path, title = item

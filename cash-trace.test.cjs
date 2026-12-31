@@ -46,7 +46,7 @@ test('shared cases restore balances and denied clipboard access exposes a copyab
    {getElementById:id=>nodes[id]??={},querySelectorAll:q=>q==='input'?controls:buttons},location,window,navigator);
  assert.equal(nodes.bank.textContent,'₹80,000');
  await nodes.copy.onclick();
- assert.equal(copied,'https://leoooo07.github.io/Leoooo07/cash-trace.html'+location.hash);
+ assert.equal(copied,'https://hemantlabs.github.io/hemantlabs/cash-trace.html'+location.hash);
  navigator.clipboard=null;
  Object.assign(nodes.manual,{focus(){},select(){}});
  await nodes.copy.onclick();

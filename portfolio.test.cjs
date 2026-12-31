@@ -13,7 +13,7 @@ const routes={
 test('each guided case has a distinct entry point and a default example',()=>{
   assert.equal(cards.length,Object.keys(routes).length);
   for(const [name,hash] of Object.entries(routes)){
-    const base='https://leoooo07.github.io/'+name+'/'+name+'.html';
+    const base='https://hemantlabs.github.io/'+name+'/'+name+'.html';
     const card=cards.find(c=>c.includes('href="'+base+'"'));
     assert.ok(card,name);
     assert.ok(card.includes('href="'+base+'#'+hash+'"'),hash);
