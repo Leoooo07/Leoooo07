@@ -29,3 +29,31 @@ test('presets and slider update the bank and reserve message',()=>{
   buttons[0].onclick();controls[0].value=110000;controls[0].oninput();
   assert.match(nodes.insight.textContent,/Reserve covered/);
 });
+test('all slider positions survive sharing and invalid inputs are rejected',()=>{
+ const {scenarioHash,readScenario}=new Function(script.split('const el =')[0]+';return {scenarioHash,readScenario}')();
+ for(let r=0;r<=200000;r+=5000)for(let p=0;p<=120000;p+=5000)for(let e=0;e<=80000;e+=5000)
+   assert.deepEqual(readScenario(scenarioHash([r,p,e])),[r,p,e]);
+ for(const bad of ['1,0,0','205000,0,0','0,125000,0','0,0,85000','1e4,0,0','-5000,0,0','0,0,0,0','0,0,<svg>'])
+   assert.equal(readScenario('#case='+bad),null);
+});
+test('shared cases restore balances and denied clipboard access exposes a copyable URL',async()=>{
+ const nodes={},controls=[0,0,0].map(value=>({value,setAttribute(){}}));
+ const buttons=[{dataset:{case:'90000,90000,40000'},setAttribute(){}}];
+ const location={hash:'#case=110000,90000,40000'},window={addEventListener(k,f){this[k]=f}};
+ let copied;
+ const navigator={clipboard:{async writeText(link){copied=link}}};
+ new Function('document','location','window','navigator',script)(
+   {getElementById:id=>nodes[id]??={},querySelectorAll:q=>q==='input'?controls:buttons},location,window,navigator);
+ assert.equal(nodes.bank.textContent,'₹80,000');
+ await nodes.copy.onclick();
+ assert.equal(copied,'https://leoooo07.github.io/Leoooo07/cash-trace.html'+location.hash);
+ navigator.clipboard=null;
+ Object.assign(nodes.manual,{focus(){},select(){}});
+ await nodes.copy.onclick();
+ assert.equal(nodes.manual.hidden,false);
+ assert.equal(nodes.manual.value,copied);
+ location.hash='#case=12,0,0';window.hashchange();
+ assert.equal(nodes.manual.hidden,true);
+ assert.equal(nodes.bank.textContent,'₹60,000');
+ assert.match(nodes.notice.textContent,/Invalid/);
+});
