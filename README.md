@@ -14,14 +14,11 @@ This picture is live. Something has just happened at a fictional tea company and
 
 ## BooksCI · A spell-check for accounting files
 
+[![BooksCI marks line 4 of a bank statement in a pull request. The balance should be 3,57,840.00 but the file says 3,58,740.00.](https://raw.githubusercontent.com/hemantlabs/BooksCI/main/preview.png)](https://github.com/hemantlabs/BooksCI/pull/1/files)
+
 **[See it catch six mistakes](https://github.com/hemantlabs/BooksCI/pull/1/files)** · [Add it to your repository](https://github.com/hemantlabs/BooksCI#add-it-to-your-repository) · [What it checks](https://github.com/hemantlabs/BooksCI#what-it-checks)
 
-```text
-purchases.csv:3   Taxable 33,800.00 plus tax 6,084.00 is 39,884.00, but the total says 39,848.00.
-journal.csv:6     Entry JV-102 does not balance, a gap of 450.00.
-```
-
-A GitHub Action that reads journals, invoice lists and bank statements in a pull request and marks the exact line that is wrong. Setup is one short file.
+A GitHub Action that reads journals, invoice lists and bank statements in a pull request and marks the exact line that is wrong. It takes files as banks and accounting software export them. Setup is one short file.
 
 ## ControlCrashTest · Put your controls on trial
 

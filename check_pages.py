@@ -11,6 +11,10 @@ targets['LeoFinanceOS/LeoFinanceOS.html']='Leo Finance OS'
 targets['hemantlabs/']='Hemant Raut'
 targets['hemantlabs/audit-duel.html']='Audit Duel'
 targets['ControlCrashTest/ControlCrashTest.html']='ControlCrashTest'
+targets['hemantlabs/cash-trace.html']='Cash Trace'
+targets['MarginBridge/']='MarginBridge'
+targets['The-CFO-Challenge/']='The CFO Challenge'
+targets['The-CFO-Challenge/investigation.html']='The Missing ₹12 Lakh'
 
 def check(item):
     path, title = item

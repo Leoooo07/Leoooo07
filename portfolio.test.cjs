@@ -26,3 +26,7 @@ test('task filters still find the expected tools',()=>{
     assert.equal(cards.filter(c=>c.match(/data-groups="([^"]+)"/)[1].split(' ').includes(group)).length,count);
   }
 });
+test('projects that live on GitHub are linked and do not change the tool filters',()=>{
+  for(const name of ['BooksCI','KeepTheBooks','LedgerWarehouse'])assert.ok(html.includes('<a href="https://github.com/hemantlabs/'+name+'"><small>'),name);
+  assert.ok(html.indexOf('class="paths github"')>html.indexOf('</main>'));
+});
